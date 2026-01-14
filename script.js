@@ -63,3 +63,7 @@ function subscript() {
 function superscript() {
     document.execCommand('superscript', false, null);
 }
+
+function makeHeading(tag) {
+    document.execCommand('formatBlock', false, tag);
+}
