@@ -11,3 +11,7 @@ function makeItalic() {
 function makeUnderline() {
     document.execCommand('underline', false, null);
 }
+
+function changeFontSize(size) {
+    document.execCommand('fontSize', false, size);
+}
