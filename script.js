@@ -212,3 +212,11 @@ function toLowerCase() {
     var editor = document.getElementById('editor');
     editor.innerText = editor.innerText.toLowerCase();
 }
+
+function insertEmoji() {
+    var emojis = ['😀', '😂', '😊', '😍', '🤔', '👍', '❤️', '🎉', '🔥', '✨'];
+    var emoji = prompt('Pick emoji number (1-10):\n1:😀 2:😂 3:😊 4:😍 5:🤔\n6:👍 7:❤️ 8:🎉 9:🔥 10:✨');
+    if (emoji && emoji >= 1 && emoji <= 10) {
+        document.execCommand('insertHTML', false, emojis[emoji - 1]);
+    }
+}
