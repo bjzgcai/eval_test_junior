@@ -75,3 +75,10 @@ function blockquote() {
 function insertHR() {
     document.execCommand('insertHorizontalRule', false, null);
 }
+
+function addLink() {
+    var url = prompt('Enter URL:');
+    if (url) {
+        document.execCommand('createLink', false, url);
+    }
+}
