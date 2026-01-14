@@ -1,4 +1,5 @@
 console.log('Editor loaded!');
+console.log('Version 1.0');
 
 function makeBold() {
     document.execCommand('bold', false, null);
