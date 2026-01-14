@@ -157,3 +157,17 @@ function insertTable() {
         document.execCommand('insertHTML', false, table);
     }
 }
+
+var darkMode = false;
+function toggleDarkMode() {
+    darkMode = !darkMode;
+    if (darkMode) {
+        document.body.style.background = '#2b2b2b';
+        document.body.style.color = '#fff';
+        document.querySelector('.container').style.background = '#3b3b3b';
+    } else {
+        document.body.style.background = '#f0f0f0';
+        document.body.style.color = '#000';
+        document.querySelector('.container').style.background = 'white';
+    }
+}
