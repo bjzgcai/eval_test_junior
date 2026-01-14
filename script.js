@@ -126,3 +126,13 @@ function updateStats() {
 function printContent() {
     window.print();
 }
+
+function exportHTML() {
+    var content = document.getElementById('editor').innerHTML;
+    var blob = new Blob([content], {type: 'text/html'});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'document.html';
+    a.click();
+}
