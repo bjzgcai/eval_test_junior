@@ -195,3 +195,10 @@ setInterval(function() {
     var content = document.getElementById('editor').innerHTML;
     localStorage.setItem('editorContent', content);
 }, 30000);
+
+function copyAll() {
+    document.getElementById('editor').focus();
+    document.execCommand('selectAll', false, null);
+    document.execCommand('copy', false, null);
+    alert('Content copied!');
+}
