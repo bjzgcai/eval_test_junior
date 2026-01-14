@@ -71,3 +71,7 @@ function makeHeading(tag) {
 function blockquote() {
     document.execCommand('formatBlock', false, 'blockquote');
 }
+
+function insertHR() {
+    document.execCommand('insertHorizontalRule', false, null);
+}
