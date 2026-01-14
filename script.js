@@ -59,3 +59,7 @@ function strikethrough() {
 function subscript() {
     document.execCommand('subscript', false, null);
 }
+
+function superscript() {
+    document.execCommand('superscript', false, null);
+}
