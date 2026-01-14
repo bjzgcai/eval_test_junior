@@ -171,3 +171,14 @@ function toggleDarkMode() {
         document.querySelector('.container').style.background = 'white';
     }
 }
+
+var zoomLevel = 100;
+function zoomIn() {
+    zoomLevel += 10;
+    document.getElementById('editor').style.fontSize = zoomLevel + '%';
+}
+
+function zoomOut() {
+    zoomLevel -= 10;
+    document.getElementById('editor').style.fontSize = zoomLevel + '%';
+}
