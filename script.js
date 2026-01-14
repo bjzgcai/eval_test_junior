@@ -97,3 +97,7 @@ function insertImage() {
 function selectAll() {
     document.execCommand('selectAll', false, null);
 }
+
+function clearFormat() {
+    document.execCommand('removeFormat', false, null);
+}
