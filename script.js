@@ -140,3 +140,20 @@ function exportHTML() {
 function codeBlock() {
     document.execCommand('formatBlock', false, 'pre');
 }
+
+function insertTable() {
+    var rows = prompt('Rows:', '2');
+    var cols = prompt('Columns:', '2');
+    if (rows && cols) {
+        var table = '<table border="1">';
+        for (var i = 0; i < rows; i++) {
+            table += '<tr>';
+            for (var j = 0; j < cols; j++) {
+                table += '<td>Cell</td>';
+            }
+            table += '</tr>';
+        }
+        table += '</table>';
+        document.execCommand('insertHTML', false, table);
+    }
+}
