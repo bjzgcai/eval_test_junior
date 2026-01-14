@@ -101,3 +101,9 @@ function selectAll() {
 function clearFormat() {
     document.execCommand('removeFormat', false, null);
 }
+
+function saveContent() {
+    var content = document.getElementById('editor').innerHTML;
+    localStorage.setItem('editorContent', content);
+    alert('Content saved!');
+}
