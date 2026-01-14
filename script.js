@@ -189,3 +189,9 @@ function findText() {
         window.find(searchText);
     }
 }
+
+// Auto-save every 30 seconds
+setInterval(function() {
+    var content = document.getElementById('editor').innerHTML;
+    localStorage.setItem('editorContent', content);
+}, 30000);
