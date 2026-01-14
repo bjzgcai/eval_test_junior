@@ -35,3 +35,7 @@ function alignText(alignment) {
 function makeList(type) {
     document.execCommand(type, false, null);
 }
+
+function indentText() {
+    document.execCommand('indent', false, null);
+}
