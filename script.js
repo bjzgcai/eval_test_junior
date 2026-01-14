@@ -86,3 +86,10 @@ function addLink() {
 function removeLink() {
     document.execCommand('unlink', false, null);
 }
+
+function insertImage() {
+    var url = prompt('Enter image URL:');
+    if (url) {
+        document.execCommand('insertImage', false, url);
+    }
+}
