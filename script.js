@@ -122,3 +122,7 @@ function updateStats() {
     document.getElementById('wordCount').textContent = words;
     document.getElementById('charCount').textContent = chars;
 }
+
+function printContent() {
+    window.print();
+}
