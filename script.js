@@ -82,3 +82,7 @@ function addLink() {
         document.execCommand('createLink', false, url);
     }
 }
+
+function removeLink() {
+    document.execCommand('unlink', false, null);
+}
