@@ -19,3 +19,7 @@ function changeFontSize(size) {
 function changeFontColor(color) {
     document.execCommand('foreColor', false, color);
 }
+
+function changeBackgroundColor(color) {
+    document.execCommand('backColor', false, color);
+}
