@@ -114,3 +114,11 @@ function loadContent() {
         document.getElementById('editor').innerHTML = content;
     }
 }
+
+function updateStats() {
+    var text = document.getElementById('editor').innerText;
+    var words = text.trim().split(/\s+/).filter(function(word) { return word.length > 0; }).length;
+    var chars = text.length;
+    document.getElementById('wordCount').textContent = words;
+    document.getElementById('charCount').textContent = chars;
+}

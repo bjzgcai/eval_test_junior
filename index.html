@@ -54,10 +54,11 @@
             <button onclick="loadContent()">Load</button>
         </div>
         <div class="editor-area">
-            <div id="editor" contenteditable="true">
+            <div id="editor" contenteditable="true" onkeyup="updateStats()">
                 Start typing here...
             </div>
         </div>
+        <div id="stats">Words: <span id="wordCount">0</span> | Characters: <span id="charCount">0</span></div>
     </div>
     <script src="script.js"></script>
 </body>
