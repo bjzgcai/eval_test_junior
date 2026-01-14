@@ -136,3 +136,7 @@ function exportHTML() {
     a.download = 'document.html';
     a.click();
 }
+
+function codeBlock() {
+    document.execCommand('formatBlock', false, 'pre');
+}
