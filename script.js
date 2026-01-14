@@ -7,3 +7,7 @@ function makeBold() {
 function makeItalic() {
     document.execCommand('italic', false, null);
 }
+
+function makeUnderline() {
+    document.execCommand('underline', false, null);
+}
