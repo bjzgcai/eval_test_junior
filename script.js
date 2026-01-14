@@ -23,3 +23,7 @@ function changeFontColor(color) {
 function changeBackgroundColor(color) {
     document.execCommand('backColor', false, color);
 }
+
+function changeFontFamily(font) {
+    document.execCommand('fontName', false, font);
+}
