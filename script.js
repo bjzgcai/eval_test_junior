@@ -107,3 +107,10 @@ function saveContent() {
     localStorage.setItem('editorContent', content);
     alert('Content saved!');
 }
+
+function loadContent() {
+    var content = localStorage.getItem('editorContent');
+    if (content) {
+        document.getElementById('editor').innerHTML = content;
+    }
+}
