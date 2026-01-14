@@ -220,3 +220,10 @@ function insertEmoji() {
         document.execCommand('insertHTML', false, emojis[emoji - 1]);
     }
 }
+
+function clearAll() {
+    if (confirm('Clear all content?')) {
+        document.getElementById('editor').innerHTML = '';
+        updateStats();
+    }
+}
