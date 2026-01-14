@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f0f0f0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.toolbar {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}
+
+.toolbar button {
+    margin: 2px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border: 1px solid #999;
+    background: white;
+    border-radius: 3px;
+}
+
+.toolbar button:hover {
+    background: #e0e0e0;
+}
+
+#editor {
+    min-height: 400px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background: white;
+    outline: none;
+}
+
+#editor:focus {
+    border-color: #4CAF50;
+}
