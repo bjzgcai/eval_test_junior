@@ -55,3 +55,7 @@ function redo() {
 function strikethrough() {
     document.execCommand('strikeThrough', false, null);
 }
+
+function subscript() {
+    document.execCommand('subscript', false, null);
+}
