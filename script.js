@@ -43,3 +43,7 @@ function indentText() {
 function outdentText() {
     document.execCommand('outdent', false, null);
 }
+
+function undo() {
+    document.execCommand('undo', false, null);
+}
