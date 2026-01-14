@@ -15,3 +15,7 @@ function makeUnderline() {
 function changeFontSize(size) {
     document.execCommand('fontSize', false, size);
 }
+
+function changeFontColor(color) {
+    document.execCommand('foreColor', false, color);
+}
