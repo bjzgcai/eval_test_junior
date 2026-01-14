@@ -39,3 +39,7 @@ function makeList(type) {
 function indentText() {
     document.execCommand('indent', false, null);
 }
+
+function outdentText() {
+    document.execCommand('outdent', false, null);
+}
