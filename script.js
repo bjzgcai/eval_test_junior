@@ -51,3 +51,7 @@ function undo() {
 function redo() {
     document.execCommand('redo', false, null);
 }
+
+function strikethrough() {
+    document.execCommand('strikeThrough', false, null);
+}
