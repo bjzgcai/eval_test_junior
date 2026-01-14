@@ -93,3 +93,7 @@ function insertImage() {
         document.execCommand('insertImage', false, url);
     }
 }
+
+function selectAll() {
+    document.execCommand('selectAll', false, null);
+}
