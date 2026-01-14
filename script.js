@@ -67,3 +67,7 @@ function superscript() {
 function makeHeading(tag) {
     document.execCommand('formatBlock', false, tag);
 }
+
+function blockquote() {
+    document.execCommand('formatBlock', false, 'blockquote');
+}
