@@ -182,3 +182,10 @@ function zoomOut() {
     zoomLevel -= 10;
     document.getElementById('editor').style.fontSize = zoomLevel + '%';
 }
+
+function findText() {
+    var searchText = prompt('Find:');
+    if (searchText) {
+        window.find(searchText);
+    }
+}
