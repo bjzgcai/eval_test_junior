@@ -202,3 +202,13 @@ function copyAll() {
     document.execCommand('copy', false, null);
     alert('Content copied!');
 }
+
+function toUpperCase() {
+    var editor = document.getElementById('editor');
+    editor.innerText = editor.innerText.toUpperCase();
+}
+
+function toLowerCase() {
+    var editor = document.getElementById('editor');
+    editor.innerText = editor.innerText.toLowerCase();
+}
