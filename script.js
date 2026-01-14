@@ -27,3 +27,7 @@ function changeBackgroundColor(color) {
 function changeFontFamily(font) {
     document.execCommand('fontName', false, font);
 }
+
+function alignText(alignment) {
+    document.execCommand('justify' + alignment.charAt(0).toUpperCase() + alignment.slice(1), false, null);
+}
